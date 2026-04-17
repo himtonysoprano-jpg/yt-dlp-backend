@@ -1,0 +1,17 @@
+{
+  "name": "yt-dlp-backend",
+  "version": "1.0.0",
+  "description": "yt-dlp backend API service for Flutter video downloader app",
+  "main": "index.ts",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.4.0",
+    "yt-dlp-wrap": "^2.3.12"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
